@@ -1,6 +1,6 @@
 ---
 name: eval-harness
-description: Eval-driven development framework: define capability and regression evals before implementing, run them continuously, and track reliability with pass@k metrics. Use when setting up or running evals for a feature or AI workflow.
+description: "Eval-driven development framework: define capability and regression evals before implementing, run them continuously, and track reliability with pass@k metrics. Use when setting up or running evals for a feature or AI workflow."
 ---
 
 # Eval Harness Skill

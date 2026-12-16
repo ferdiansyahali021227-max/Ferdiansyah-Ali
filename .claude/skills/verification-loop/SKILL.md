@@ -1,3 +1,8 @@
+---
+name: verification-loop
+description: Run a full verification pass (build, type check, lint, tests with coverage, security scan, diff review) and report a pass/fail verdict. Use after finishing a feature or significant change, after refactoring, and before opening a PR.
+---
+
 # Verification Loop Skill
 
 A comprehensive verification system for Claude Code sessions.

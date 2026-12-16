@@ -1,3 +1,8 @@
+---
+name: project-guidelines-example
+description: Example template of a project-specific guidelines skill (architecture, file layout, code patterns, testing, deployment), based on a production app. Use as a starting point when writing guidelines for your own project, not as rules for this repo.
+---
+
 # Project Guidelines Skill (Example)
 
 This is an example of a project-specific skill. Use this as a template for your own projects.
